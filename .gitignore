@@ -1,0 +1,6 @@
+echo ".env" >> .gitignore
+echo ".venv/" >> .gitignore
+echo "__pycache__/" >> .gitignore
+.env
+.venv/
+__pycache__/
